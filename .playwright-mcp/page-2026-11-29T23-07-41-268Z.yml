@@ -1,0 +1,242 @@
+- main [ref=e2]:
+  - generic [ref=e4]:
+    - navigation [ref=e5]:
+      - generic [ref=e7]:
+        - link "Umar Ilyas" [ref=e9] [cursor=pointer]:
+          - /url: "#profile"
+        - generic [ref=e12]:
+          - link "About" [ref=e13] [cursor=pointer]:
+            - /url: "#about"
+          - link "Experience" [ref=e14] [cursor=pointer]:
+            - /url: "#experience"
+          - link "Products" [ref=e15] [cursor=pointer]:
+            - /url: "#products"
+          - link "Projects" [ref=e16] [cursor=pointer]:
+            - /url: "#projects"
+          - link "Certifications" [ref=e17] [cursor=pointer]:
+            - /url: "#certifications"
+          - link "Contact" [ref=e18] [cursor=pointer]:
+            - /url: "#contact"
+          - button "Switch to dark theme" [ref=e19]
+    - generic [ref=e23]:
+      - generic [ref=e26]:
+        - generic [ref=e27]: AI/ML Engineer · Lahore, Pakistan
+        - heading "Hello I am Muhammad Umar Ilyas 👋🏻" [level=1] [ref=e31]:
+          - generic [ref=e32]: Hello
+          - generic [ref=e34]: Hello
+          - text: I am Muhammad Umar Ilyas 👋🏻
+        - paragraph [ref=e35]: AI/ML Engineer · Generative AI & NLP
+        - paragraph [ref=e36]: I build practical AI systems across retrieval, language, and multimodal workflows, with a focus on reliable outputs and secure access to information.
+        - generic [ref=e37]:
+          - link "View résumé" [ref=e38] [cursor=pointer]:
+            - /url: /assets/resume.pdf
+          - link "Get in touch" [ref=e39] [cursor=pointer]:
+            - /url: "#contact"
+      - group "Technology stack" [ref=e47]:
+        - generic [ref=e48]:
+          - img "Tech stack logo 01" [ref=e50]
+          - img "Tech stack logo 02" [ref=e52]
+          - img "Tech stack logo 03" [ref=e54]
+          - img "Tech stack logo 04" [ref=e56]
+          - img "Tech stack logo 05" [ref=e58]
+          - img "Tech stack logo 06" [ref=e60]
+          - img "Tech stack logo 07" [ref=e62]
+          - img "Tech stack logo 08" [ref=e64]
+          - img "Tech stack logo 09" [ref=e66]
+          - img "Tech stack logo 10" [ref=e68]
+          - img "Tech stack logo 11" [ref=e70]
+          - img "Tech stack logo 12" [ref=e72]
+          - img "Tech stack logo 13" [ref=e74]
+          - img "Tech stack logo 14" [ref=e76]
+          - img "Tech stack logo 15" [ref=e78]
+          - img "Tech stack logo 16" [ref=e80]
+          - img "Tech stack logo 17" [ref=e82]
+          - img "Tech stack logo 18" [ref=e84]
+          - img "Tech stack logo 19" [ref=e86]
+          - img "Tech stack logo 20" [ref=e88]
+    - generic [ref=e153]:
+      - generic [ref=e154]:
+        - paragraph [ref=e155]: Get To Know More
+        - heading "About Me" [level=2] [ref=e156]
+      - paragraph [ref=e158]: AI/ML Engineer building practical AI products across Generative AI, NLP, retrieval-augmented generation, and multimodal evaluation. I turn complex requirements into reliable backend systems, with a focus on evidence-grounded outputs, traceability, and secure access to information.
+      - generic [ref=e160]:
+        - generic [ref=e161]:
+          - img "Experience" [ref=e162]
+          - heading "Experience" [level=3] [ref=e163]
+          - paragraph [ref=e164]: AI/ML Engineer at Wurxmedia, building LLM-powered backends, evaluation pipelines, and secure knowledge assistants.
+        - generic [ref=e165]:
+          - img "Education" [ref=e166]
+          - heading "Education" [level=3] [ref=e167]
+          - paragraph [ref=e168]: B.S. in Data ScienceFAST-NUCES, Lahore · June 2026
+    - generic [ref=e170]:
+      - generic [ref=e171]:
+        - paragraph [ref=e172]: Where I’ve Made an Impact
+        - heading "Experience" [level=2] [ref=e173]
+      - generic [ref=e174]:
+        - article [ref=e175]:
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - heading "Wurxmedia" [level=3] [ref=e178]
+              - paragraph [ref=e179]: AI/ML Engineer
+            - generic [ref=e180]:
+              - paragraph [ref=e181]: February 2026 – Present
+              - paragraph [ref=e182]: Lahore, Pakistan
+          - list [ref=e183]:
+            - listitem [ref=e184]: Building AI backends with LLM integrations, retrieval workflows, structured data extraction, and API services.
+            - listitem [ref=e185]: Developing website auditing and video compliance systems that combine deterministic checks, semantic matching, and evidence-grounded LLM reasoning.
+            - listitem [ref=e186]: Designing role-aware document assistance so people can get useful answers from company knowledge while access controls protect restricted information.
+        - article [ref=e187]:
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - heading "TAREENITY" [level=3] [ref=e190]
+              - paragraph [ref=e191]: Machine Learning Intern
+            - paragraph [ref=e193]: June 2025 – August 2025
+          - list [ref=e194]:
+            - listitem [ref=e195]: Prepared and cleaned datasets for machine learning workflows, improving consistency and readiness for analysis.
+            - listitem [ref=e196]: Performed exploratory data analysis and feature engineering to identify patterns and support model development.
+            - listitem [ref=e197]: Benchmarked machine learning models and evaluated their performance to inform model selection.
+    - generic [ref=e199]:
+      - generic [ref=e200]:
+        - paragraph [ref=e201]: Explore My
+        - heading "Technical Skills" [level=2] [ref=e202]
+      - generic [ref=e203]:
+        - generic [ref=e204]:
+          - heading "AI, ML & Language Models" [level=3] [ref=e205]
+          - generic [ref=e206]:
+            - generic [ref=e207]:
+              - img "check" [ref=e208]
+              - heading "Generative AI & Large Language Models" [level=4] [ref=e210]
+            - generic [ref=e211]:
+              - img "check" [ref=e212]
+              - heading "Retrieval-Augmented Generation (RAG)" [level=4] [ref=e214]
+            - generic [ref=e215]:
+              - img "check" [ref=e216]
+              - heading "LangChain, Embeddings & Semantic Search" [level=4] [ref=e218]
+            - generic [ref=e219]:
+              - img "check" [ref=e220]
+              - heading "Gemini, OpenAI GPT, LLaMA & Ollama" [level=4] [ref=e222]
+            - generic [ref=e223]:
+              - img "check" [ref=e224]
+              - heading "NLP, Transformers & Hugging Face" [level=4] [ref=e226]
+            - generic [ref=e227]:
+              - img "check" [ref=e228]
+              - heading "Multimodal AI & Computer Vision" [level=4] [ref=e230]
+        - generic [ref=e231]:
+          - heading "Engineering & Infrastructure" [level=3] [ref=e232]
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - img "check" [ref=e235]
+              - heading "Python, SQL & JavaScript" [level=4] [ref=e237]
+            - generic [ref=e238]:
+              - img "check" [ref=e239]
+              - heading "FastAPI & REST APIs" [level=4] [ref=e241]
+            - generic [ref=e242]:
+              - img "check" [ref=e243]
+              - heading "PostgreSQL, SQLite & SQLAlchemy" [level=4] [ref=e245]
+            - generic [ref=e246]:
+              - img "check" [ref=e247]
+              - heading "Docker, Alembic & Pytest" [level=4] [ref=e249]
+            - generic [ref=e250]:
+              - img "check" [ref=e251]
+              - heading "PyTorch, TensorFlow & Scikit-learn" [level=4] [ref=e253]
+            - generic [ref=e254]:
+              - img "check" [ref=e255]
+              - heading "AWS, GCP, Git, Linux & MCP" [level=4] [ref=e257]
+    - generic [ref=e259]:
+      - generic [ref=e260]:
+        - paragraph [ref=e261]: Products I Help Build
+        - heading "Applied AI Products" [level=2] [ref=e262]
+        - paragraph [ref=e263]: Practical AI systems designed around trustworthy answers, clear evidence, and real user needs.
+      - region "Applied AI products" [ref=e266]:
+        - generic [ref=e268]: "Role-Aware AI Assistant: 01. Permission-aware answers"
+      - generic [ref=e269]:
+        - button "Role-Aware Company AI Assistant" [ref=e270]
+        - button "AEO/GEO Website Audit Platform" [ref=e271]
+        - button "TikTok Shop Video Compliance" [ref=e272]
+        - button "Prism" [ref=e273]
+      - article [ref=e274]:
+        - paragraph [ref=e275]: Secure knowledge assistant
+        - heading "Role-Aware Company AI Assistant" [level=3] [ref=e276]
+        - paragraph [ref=e277]: Answers questions using company reports, documents, and learning materials. Responses are tailored to each role and grounded in permitted source material, helping teams find what they need while keeping restricted information protected.
+        - generic [ref=e278]:
+          - paragraph [ref=e279]: Product focus
+          - paragraph [ref=e280]: Permission-aware answers
+          - paragraph [ref=e281]: Generative AI · Document Intelligence · Role-Based Access
+    - generic [ref=e283]:
+      - generic [ref=e284]:
+        - paragraph [ref=e285]: Browse My Recent
+        - heading "Projects" [level=2] [ref=e286]
+      - generic [ref=e287]:
+        - generic [ref=e288]:
+          - heading "MiroFish MCP Integration" [level=3] [ref=e289]
+          - paragraph [ref=e290]: Python • Model Context Protocol • AI Agents
+          - paragraph [ref=e291]: Integrated MiroFish simulation workflows into an MCP server for compatible AI assistants, including tool interfaces, simulation execution, task tracking, graph identifiers, and lifecycle management.
+        - generic [ref=e292]:
+          - heading "Legal Case Research Agent" [level=3] [ref=e293]
+          - paragraph [ref=e294]: FastAPI • Next.js • LangChain • FAISS • pgvector
+          - paragraph [ref=e295]: Built a RAG-powered legal research assistant that retrieves and synthesizes case information from document collections. Hybrid vector search, source citations, and grounding checks improve answer traceability; the Dockerized API includes authentication, rate limiting, and automated tests.
+        - generic [ref=e296]:
+          - heading "Portable Cognitive Memory" [level=3] [ref=e297]
+          - paragraph [ref=e298]: FastAPI • React • Three.js • SQLite • LLM APIs
+          - paragraph [ref=e299]: Created a local-first knowledge system that organizes information into a connected graph. An interactive React and Three.js interface supports graph exploration, while SQLite persistence and multiple LLM providers power flexible knowledge retrieval.
+        - generic [ref=e300]:
+          - heading "Multimodal Semantic Search" [level=3] [ref=e301]
+          - paragraph [ref=e302]: CLIP • FAISS • Transformers • Scikit-learn
+          - paragraph [ref=e303]: Developed text-to-image and image-to-image retrieval using CLIP embeddings and FAISS. Explored Product Quantization for efficient vector search and compared transformer-based and traditional machine learning approaches for classification.
+    - generic [ref=e305]:
+      - generic [ref=e306]:
+        - paragraph [ref=e307]: Ongoing Learning
+        - heading "Certifications" [level=2] [ref=e308]
+      - generic [ref=e309]:
+        - article [ref=e310]:
+          - generic [ref=e315]:
+            - heading "Advanced TikTok Shop Ads Achievement" [level=3] [ref=e316]
+            - paragraph [ref=e317]: TikTok Academy
+            - paragraph [ref=e318]: November 2026
+        - article [ref=e319]:
+          - generic [ref=e324]:
+            - heading "App Promotion Achievement" [level=3] [ref=e325]
+            - paragraph [ref=e326]: TikTok Academy
+            - paragraph [ref=e327]: November 2026
+        - article [ref=e328]:
+          - generic [ref=e333]:
+            - heading "Advanced App Promotion Ads Achievement" [level=3] [ref=e334]
+            - paragraph [ref=e335]: TikTok Academy
+            - paragraph [ref=e336]: November 2026
+        - article [ref=e337]:
+          - generic [ref=e342]:
+            - heading "Machine Learning Crash Course" [level=3] [ref=e343]
+            - paragraph [ref=e344]: Google Developer Program
+    - generic [ref=e345]:
+      - generic [ref=e346]:
+        - generic [ref=e347]:
+          - paragraph [ref=e348]: Get in Touch
+          - heading "Contact Me" [level=2] [ref=e349]
+        - generic [ref=e351]:
+          - link "Email umar632708@gmail.com" [ref=e352] [cursor=pointer]:
+            - /url: mailto:umar632708@gmail.com
+            - img "Email" [ref=e354]
+            - generic [ref=e355]: umar632708@gmail.com
+          - link "LinkedIn LinkedIn" [ref=e356] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/umar-ilyas-b98241336
+            - img "LinkedIn" [ref=e358]
+            - generic [ref=e359]: LinkedIn
+          - link "Call +923104994473" [ref=e360] [cursor=pointer]:
+            - /url: tel:+923104994473
+            - img "Call" [ref=e362]
+            - generic [ref=e363]: "+923104994473"
+      - generic [ref=e364]:
+        - generic [ref=e365]:
+          - link "About" [ref=e366] [cursor=pointer]:
+            - /url: "#about"
+          - link "Experience" [ref=e367] [cursor=pointer]:
+            - /url: "#experience"
+          - link "Products" [ref=e368] [cursor=pointer]:
+            - /url: "#products"
+          - link "Projects" [ref=e369] [cursor=pointer]:
+            - /url: "#projects"
+          - link "Certifications" [ref=e370] [cursor=pointer]:
+            - /url: "#certifications"
+          - link "Contact" [ref=e371] [cursor=pointer]:
+            - /url: "#contact"
+        - paragraph [ref=e372]: Copyright © 2026 Umar Ilyas. All Rights Reserved.

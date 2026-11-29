@@ -1,0 +1,30 @@
+
+> portfolio@0.1.0 dev
+> next dev --webpack
+
+▲ Next.js 16.2.4 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://172.22.48.1:3000
+✓ Ready in 2.7s
+Error: Cannot find module '../../after/builtin-request-context'
+Require stack:
+- f:\docs\resume\portfolio\node_modules\next\dist\server\web\sandbox\context.js
+- f:\docs\resume\portfolio\node_modules\next\dist\server\web\sandbox\sandbox.js
+- f:\docs\resume\portfolio\node_modules\next\dist\server\web\sandbox\index.js
+- f:\docs\resume\portfolio\node_modules\next\dist\build\utils.js
+- f:\docs\resume\portfolio\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- f:\docs\resume\portfolio\node_modules\next\dist\server\lib\router-server.js
+- f:\docs\resume\portfolio\node_modules\next\dist\server\lib\start-server.js
+    at ignore-listed frames {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\server\\web\\sandbox\\context.js',
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\server\\web\\sandbox\\sandbox.js',
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\server\\web\\sandbox\\index.js',
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\build\\utils.js',
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'f:\\docs\\resume\\portfolio\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ]
+}
+[?25h

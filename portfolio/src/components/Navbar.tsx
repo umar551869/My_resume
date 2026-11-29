@@ -2,7 +2,7 @@
 
 import * as React from "react"
 import { ThemeToggle } from "./theme-toggle"
-import { motion } from "framer-motion"
+import { motion } from "motion/react"
 import { Menu, X } from "lucide-react"
 
 export function Navbar() {
@@ -10,33 +10,18 @@ export function Navbar() {
 
   const toggleMenu = () => setIsOpen(!isOpen)
 
+  // Native smooth scrolling replaces a 1200ms requestAnimationFrame loop. The
+  // old version called window.scrollTo from the main thread every frame, so any
+  // layout or paint work mid-scroll showed up as stutter; it also ignored the
+  // `scroll-margin-top` already set on every section. The browser handles this
+  // off the main thread and honours prefers-reduced-motion for free.
   const handleScroll = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    e.preventDefault()
-    const targetId = href.replace(/.*\#/, "")
+    const targetId = href.replace(/.*#/, "")
     const elem = document.getElementById(targetId)
     if (elem) {
-      const targetPosition = elem.getBoundingClientRect().top + window.pageYOffset
-      const startPosition = window.pageYOffset
-      const distance = targetPosition - startPosition
-      const duration = 1200 // 1.2 seconds for extra smoothness
-      let startTime: number | null = null
-
-      const ease = (t: number, b: number, c: number, d: number) => {
-        t /= d / 2
-        if (t < 1) return (c / 2) * t * t + b
-        t--
-        return (-c / 2) * (t * (t - 2) - 1) + b
-      }
-
-      const animation = (currentTime: number) => {
-        if (startTime === null) startTime = currentTime
-        const timeElapsed = currentTime - startTime
-        const run = ease(timeElapsed, startPosition, distance, duration)
-        window.scrollTo(0, run)
-        if (timeElapsed < duration) requestAnimationFrame(animation)
-      }
-
-      requestAnimationFrame(animation)
+      e.preventDefault()
+      elem.scrollIntoView({ behavior: "smooth", block: "start" })
+      history.replaceState(null, "", `#${targetId}`)
     }
     setIsOpen(false)
   }
@@ -44,32 +29,35 @@ export function Navbar() {
   const links = [
     { name: "About", href: "#about" },
     { name: "Experience", href: "#experience" },
+    { name: "Products", href: "#products" },
     { name: "Projects", href: "#projects" },
+    { name: "Certifications", href: "#certifications" },
     { name: "Contact", href: "#contact" },
   ]
 
   return (
     <motion.nav 
-      initial={{ y: -100 }}
+      initial={false}
       animate={{ y: 0 }}
       transition={{ type: "spring", stiffness: 100 }}
-      className="fixed top-0 left-0 right-0 z-50 glass border-b border-[var(--glass-border)]"
+      className="fixed inset-x-0 top-3 z-50 px-3"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+      <div className="glass mx-auto max-w-6xl rounded-2xl px-4 sm:px-5">
+        <div className="flex h-[68px] items-center justify-between">
           <div className="flex-shrink-0">
-            <a href="#" className="text-2xl font-bold tracking-tight">
-              Muhammad Umar Ilyas
+            <a href="#profile" className="flex items-center gap-2.5 text-base font-bold tracking-tight sm:text-lg">
+              <img src="/assets/main1.png" alt="" className="h-9 w-9 rounded-full border border-white/50 object-cover" />
+              <span>Umar Ilyas</span>
             </a>
           </div>
           <div className="hidden md:block">
-            <div className="ml-10 flex items-center space-x-8">
+            <div className="flex items-center gap-1.5">
               {links.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
                   onClick={(e) => handleScroll(e, link.href)}
-                  className="hover:text-blue-500 transition-colors px-3 py-2 rounded-md text-sm font-medium cursor-pointer"
+                  className="glass-button h-9 rounded-full px-3 text-xs font-medium cursor-pointer lg:px-3.5 lg:text-sm"
                 >
                   {link.name}
                 </a>
@@ -77,11 +65,14 @@ export function Navbar() {
               <ThemeToggle />
             </div>
           </div>
-          <div className="md:hidden flex items-center gap-4">
+          <div className="md:hidden flex items-center gap-2">
             <ThemeToggle />
             <button
               onClick={toggleMenu}
-              className="inline-flex items-center justify-center p-2 rounded-md text-current hover:text-blue-500 focus:outline-none"
+              className="glass-button inline-flex h-10 w-10 items-center justify-center rounded-full text-current focus-visible:outline-none"
+              aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={isOpen}
+              aria-controls="mobile-navigation"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -94,15 +85,16 @@ export function Navbar() {
         <motion.div 
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden glass border-t border-[var(--glass-border)]"
+          id="mobile-navigation"
+          className="glass mx-auto mt-2 max-w-6xl rounded-2xl md:hidden"
         >
-          <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 text-center">
+          <div className="grid grid-cols-2 gap-2 p-3 text-center">
             {links.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleScroll(e, link.href)}
-                className="block px-3 py-2 rounded-md text-base font-medium hover:bg-black/5 dark:hover:bg-white/5 cursor-pointer"
+                className="glass-button min-h-11 rounded-xl px-3 py-2 text-sm font-medium cursor-pointer"
               >
                 {link.name}
               </a>

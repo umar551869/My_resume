@@ -1,31 +1,35 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@source "../";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-  --glass-bg: rgba(255, 255, 255, 0.4);
-  --glass-border: rgba(255, 255, 255, 0.2);
-  --glass-shadow: rgba(0, 0, 0, 0.1);
-  --card-bg: #ffffff;
-  --text-muted: #555555;
-  --btn-bg: #f5f5f5;
-  --btn-hover: #e5e5e5;
-  --btn-border: #e5e5e5;
-  --pill-bg: #f9f9f9;
+  --background: #f2f5fb;
+  --foreground: #111827;
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-border: rgba(255, 255, 255, 0.76);
+  --glass-shadow: rgba(32, 52, 84, 0.12);
+  --card-bg: rgba(255, 255, 255, 0.48);
+  --text-muted: #5c687b;
+  --accent: #5d62d8;
+  --btn-bg: rgba(255, 255, 255, 0.52);
+  --btn-hover: rgba(255, 255, 255, 0.8);
+  --btn-border: rgba(255, 255, 255, 0.8);
+  --pill-bg: rgba(255, 255, 255, 0.5);
 }
 
 [data-theme='dark'] {
-  --background: #0f1115;
-  --foreground: #ededed;
-  --glass-bg: rgba(20, 20, 25, 0.6);
-  --glass-border: rgba(255, 255, 255, 0.1);
-  --glass-shadow: rgba(0, 0, 0, 0.5);
-  --card-bg: #1a1c23;
-  --text-muted: #a0a0a0;
-  --btn-bg: #2a2d36;
-  --btn-hover: #3a3d46;
-  --btn-border: #3a3d46;
-  --pill-bg: #22252c;
+  --background: #090d19;
+  --foreground: #eff3ff;
+  --glass-bg: rgba(19, 28, 49, 0.66);
+  --glass-border: rgba(201, 213, 255, 0.18);
+  --glass-shadow: rgba(0, 0, 0, 0.34);
+  --card-bg: rgba(20, 29, 50, 0.66);
+  --text-muted: #aab5cb;
+  --accent: #a5a8ff;
+  --btn-bg: rgba(255, 255, 255, 0.06);
+  --btn-hover: rgba(255, 255, 255, 0.12);
+  --btn-border: rgba(201, 213, 255, 0.2);
+  --pill-bg: rgba(255, 255, 255, 0.06);
 }
 
 @theme inline {
@@ -35,61 +39,148 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), sans-serif;
   overflow-x: hidden;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
   transition: background-color 0.3s ease, color 0.3s ease;
+  background-image: radial-gradient(ellipse at 15% 5%, rgba(99, 102, 241, 0.13), transparent 34%), radial-gradient(ellipse at 86% 25%, rgba(14, 165, 233, 0.1), transparent 30%);
 }
 
-html {
-  scroll-behavior: smooth;
+canvas {
+  touch-action: none;
 }
 
-/* iOS 17 Liquid Glass Style - Highly Transparent */
+/* Shared frosted glass material */
 .glass {
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(12px) saturate(200%);
-  -webkit-backdrop-filter: blur(12px) saturate(200%);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
-  border-left: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px) saturate(165%);
+  -webkit-backdrop-filter: blur(20px) saturate(165%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 10px 30px var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 
 [data-theme='dark'] .glass {
-  background: rgba(0, 0, 0, 0.1);
-  backdrop-filter: blur(12px) saturate(200%);
-  -webkit-backdrop-filter: blur(12px) saturate(200%);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  border-left: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  box-shadow: 0 12px 34px var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 .glass-card {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
-  backdrop-filter: blur(16px) saturate(180%);
-  -webkit-backdrop-filter: blur(16px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-top: 1px solid rgba(255, 255, 255, 0.3);
-  border-left: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
-}
-
-[data-theme='dark'] .glass-card {
-  background: linear-gradient(135deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.02) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  border-left: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  background: linear-gradient(145deg, var(--card-bg), color-mix(in srgb, var(--card-bg) 62%, transparent));
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 18px 48px var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.52);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .glass-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 40px 0 var(--glass-shadow);
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 30%, var(--glass-border));
+  box-shadow: 0 24px 58px var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.glass-button {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+  color: var(--foreground);
+  background: linear-gradient(155deg, rgba(255,255,255,.68), var(--btn-bg) 55%, rgba(255,255,255,.18));
+  box-shadow: 0 8px 24px var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.8), inset 0 -1px 0 rgba(255,255,255,.22);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
+  transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+}
+
+[data-theme='dark'] .glass-button {
+  background: linear-gradient(155deg, rgba(255,255,255,.13), var(--btn-bg) 55%, rgba(255,255,255,.035));
+  box-shadow: 0 8px 24px var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.17), inset 0 -1px 0 rgba(255,255,255,.05);
+}
+
+.glass-button:hover { transform: translateY(-2px); box-shadow: 0 12px 30px var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.84); }
+.glass-button:active { transform: translateY(0) scale(.98); }
+.glass-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.glass-button--accent { color: white; border-color: rgba(255,255,255,.25); background: linear-gradient(135deg, #6868df, #7772e9 52%, #5967c9); box-shadow: 0 10px 26px rgba(84, 89, 199, .3), inset 0 1px 0 rgba(255,255,255,.38); }
+.glass-button--accent:hover { background: linear-gradient(135deg, #7676eb, #8780f0 52%, #6876dc); }
+/* The currently-shown carousel card's pill. Reads as pressed rather than
+   merely tinted: a ring lifts it off the row, and the inset shadow plus the
+   slight downward shift give it the pushed-in feel of a selected control. */
+/* Doubled class, plus an explicit dark-theme selector, so this outranks
+   `[data-theme='dark'] .glass-button`, which would otherwise win on
+   specificity and restore the default shadow. No transform: a 1px shift on
+   one pill would break the alignment of the row it sits in. */
+.glass-button.glass-button--active,
+[data-theme='dark'] .glass-button.glass-button--active {
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--accent) 70%, transparent),
+    0 8px 22px rgba(84, 89, 199, 0.42),
+    inset 0 2px 7px rgba(0, 0, 0, 0.3);
+}
+
+/* Left-align a glass button's contents. Needed as real CSS rather than
+   Tailwind's `justify-start`, because .glass-button is unlayered and so
+   outranks any layered utility regardless of source order. */
+.glass-button--start { justify-content: flex-start; text-align: left; }
+
+.glass-button__sheen { position: absolute; z-index: 0; inset: -1px; pointer-events: none; border-radius: inherit; background: linear-gradient(115deg, transparent 20%, rgba(255,255,255,.44) 45%, transparent 68%); opacity: .65; transform: translateX(-100%); transition: transform .65s ease; }
+.glass-button:hover .glass-button__sheen { transform: translateX(100%); }
+.glass-button__rim { position: absolute; z-index: 0; inset: 1px; pointer-events: none; border: 1px solid rgba(255,255,255,.35); border-radius: inherit; }
+.glass-button > :not(.glass-button__sheen):not(.glass-button__rim) { position: relative; z-index: 1; }
+
+.portfolio-hero { min-height: 100svh; background: radial-gradient(ellipse at 78% 44%, rgba(111, 117, 232, .13), transparent 34%); }
+.portfolio-hero__stage { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; background: radial-gradient(ellipse at 78% 42%, rgba(111,117,232,.14), transparent 36%), radial-gradient(ellipse at 15% 72%, rgba(25,190,173,.07), transparent 38%); }
+.portfolio-hero__stage::before { content: ""; position: absolute; inset: 4% 2.5%; border: 1px solid rgba(255,255,255,.035); border-radius: 42px; background: linear-gradient(125deg, rgba(255,255,255,.015), rgba(123,129,235,.025) 52%, rgba(255,255,255,.01)); }
+.portfolio-hero .glass-button { gap: .5rem; }
+.portfolio-hero h1 { text-wrap: balance; }
+.portfolio-hero a, nav a, footer a { text-decoration: none; }
+.portfolio-id-badge { position: relative; z-index: 10; width: min(218px, 72vw); margin: 1rem auto 2.5rem; transform-origin: 50% 0; animation: badgeSwing 4.2s ease-in-out infinite; will-change: transform; }
+.portfolio-id-badge__draggable { position: relative; width: 100%; padding-top: 76px; transform-origin: 50% 0; cursor: grab; touch-action: pan-y; user-select: none; }
+.portfolio-id-badge__draggable:active { cursor: grabbing; }
+.portfolio-id-badge__lanyard { position: absolute; top: 0; left: 50%; width: 42px; height: 102px; transform: translateX(-50%); border: 4px solid rgba(174, 185, 213, .78); border-top: 0; border-radius: 0 0 17px 17px; background: linear-gradient(90deg, rgba(255,255,255,.04), rgba(111,117,232,.25), rgba(255,255,255,.04)); box-shadow: inset 0 0 12px rgba(255,255,255,.15), 0 3px 12px rgba(20,30,70,.15); }
+.portfolio-id-badge__card { position: relative; display: flex; height: 322px; flex-direction: column; gap: 9px; overflow: hidden; border-radius: 22px; padding: 10px; }
+.portfolio-id-badge__header, .portfolio-id-badge__footer { display: flex; align-items: center; justify-content: space-between; padding: 0 4px; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.portfolio-id-badge__header span:last-child { border: 1px solid var(--glass-border); border-radius: 999px; padding: 4px 7px; color: var(--accent); font-size: 8px; letter-spacing: .08em; }
+.portfolio-id-badge__card img { width: 100%; min-height: 0; flex: 1; border-radius: 15px; object-fit: cover; object-position: center 35%; }
+.portfolio-id-badge__footer { align-items: flex-start; flex-direction: column; gap: 2px; letter-spacing: 0; }
+.portfolio-id-badge__footer strong { font-size: 13px; }
+.portfolio-id-badge__footer span { color: var(--text-muted); font-size: 11px; font-weight: 500; }
+@keyframes badgeSwing { 0%, 100% { transform: translateX(-18px) rotate(-3deg); } 50% { transform: translateX(18px) rotate(3deg); } }
+section[id] { scroll-margin-top: 6rem; }
+::selection { background: rgba(102, 105, 220, .24); }
+
+@media (max-width: 1023px) {
+  .portfolio-hero { min-height: auto; background: radial-gradient(ellipse at 50% 58%, rgba(111, 117, 232, .13), transparent 42%); }
+  .portfolio-hero__stage { background: radial-gradient(ellipse at 50% 74%, rgba(111,117,232,.15), transparent 46%), radial-gradient(ellipse at 10% 25%, rgba(25,190,173,.07), transparent 38%); }
+  .portfolio-hero__stage::before { inset: 1.5% 2%; border-radius: 30px; }
+}
+@media (min-width: 1024px) {
+  .portfolio-id-badge { position: absolute; top: 120px; right: max(8%, calc((100vw - 1180px) / 2)); width: 238px; margin: 0; }
+  .portfolio-id-badge__draggable { padding-top: 82px; }
+  .portfolio-id-badge__lanyard { height: 110px; }
+  .portfolio-id-badge__card { height: 352px; }
+}
+@media (max-width: 420px) {
+  .portfolio-id-badge { width: 190px; }
+  .portfolio-id-badge__draggable { padding-top: 66px; }
+  .portfolio-id-badge__lanyard { height: 92px; }
+  .portfolio-id-badge__card { height: 290px; }
+  .portfolio-id-badge__footer strong { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  /* The user explicitly requested a continuously swinging hero image. */
+  .portfolio-id-badge { animation-duration: 4.2s !important; animation-iteration-count: infinite !important; }
 }
 
 /* Utility to ensure text has sufficient contrast */
@@ -98,13 +189,27 @@ html {
 }
 
 /* Liquid Glass Background */
+/* The gradients already fall off to transparent, so filter: blur(40px) added
+   nothing visible while forcing a full-screen re-rasterise on every animation
+   frame. Dropping it and promoting the layer keeps the motion on the
+   compositor instead of the main thread. */
 .liquid-bg {
-  background: radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.4) 0%, transparent 50%),
-              radial-gradient(circle at 0% 50%, rgba(59, 130, 246, 0.4) 0%, transparent 50%),
-              radial-gradient(circle at 100% 50%, rgba(236, 72, 153, 0.3) 0%, transparent 50%),
-              radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.3) 0%, transparent 50%);
-  filter: blur(40px);
-  animation: liquidShift 15s ease-in-out infinite alternate;
+  background: radial-gradient(circle at 50% 0%, rgba(139, 92, 246, 0.4) 0%, transparent 55%),
+              radial-gradient(circle at 0% 50%, rgba(59, 130, 246, 0.4) 0%, transparent 55%),
+              radial-gradient(circle at 100% 50%, rgba(236, 72, 153, 0.3) 0%, transparent 55%),
+              radial-gradient(circle at 50% 100%, rgba(16, 185, 129, 0.3) 0%, transparent 55%);
+  transform: translateZ(0);
+  will-change: transform;
+  animation: liquidShift 24s ease-in-out infinite alternate;
+}
+
+/* Touch devices hold it still: the motion is decorative and competes with
+   scrolling for the compositor. */
+@media (pointer: coarse) {
+  .liquid-bg {
+    animation: none;
+    will-change: auto;
+  }
 }
 
 [data-theme='dark'] .liquid-bg {
@@ -131,4 +236,12 @@ html {
 [data-theme='dark'] .noise-bg {
   opacity: 0.08;
   mix-blend-mode: hard-light;
+}
+
+/* A full-screen blend layer makes the compositor re-blend everything beneath
+   it while scrolling. The grain is a subtle touch, so phones drop it. */
+@media (pointer: coarse) {
+  .noise-bg {
+    display: none;
+  }
 }
