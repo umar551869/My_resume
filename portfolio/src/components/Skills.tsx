@@ -1,6 +1,6 @@
 "use client"
 
-import { motion, Variants } from "framer-motion"
+import { motion, Variants } from "motion/react"
 
 export function Skills() {
   const container: Variants = {
@@ -17,25 +17,25 @@ export function Skills() {
   }
 
   const genAISkills = [
-    { name: "RAG / LangChain", level: "Advanced" },
-    { name: "LLaMA 3.1 / Qwen3", level: "Advanced" },
-    { name: "GPT-3.5 / GPT-4", level: "Advanced" },
-    { name: "Hugging Face", level: "Advanced" },
-    { name: "BART / CLIP / Ollama", level: "Intermediate" },
-    { name: "FAISS / pgvector", level: "Advanced" },
+    { name: "Generative AI & Large Language Models", level: "" },
+    { name: "Retrieval-Augmented Generation (RAG)", level: "" },
+    { name: "LangChain, Embeddings & Semantic Search", level: "" },
+    { name: "Gemini, OpenAI GPT, LLaMA & Ollama", level: "" },
+    { name: "NLP, Transformers & Hugging Face", level: "" },
+    { name: "Multimodal AI & Computer Vision", level: "" },
   ]
 
   const mlopsSkills = [
-    { name: "Docker / Compose", level: "Advanced" },
-    { name: "FastAPI / REST APIs", level: "Advanced" },
-    { name: "PostgreSQL / SQL", level: "Advanced" },
-    { name: "Next.js / JWT Auth", level: "Intermediate" },
-    { name: "Git / Linux / CI-CD", level: "Intermediate" },
-    { name: "NLTK / ROUGE / NLP", level: "Advanced" },
+    { name: "Python, SQL & JavaScript", level: "" },
+    { name: "FastAPI & REST APIs", level: "" },
+    { name: "PostgreSQL, SQLite & SQLAlchemy", level: "" },
+    { name: "Docker, Alembic & Pytest", level: "" },
+    { name: "PyTorch, TensorFlow & Scikit-learn", level: "" },
+    { name: "AWS, GCP, Git, Linux & MCP", level: "" },
   ]
 
   return (
-    <section id="experience" className="py-20 min-h-screen flex flex-col justify-center">
+    <section id="skills" className="py-20 min-h-screen flex flex-col justify-center">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
@@ -56,7 +56,7 @@ export function Skills() {
             className="glass-card p-8 rounded-3xl"
           >
             <h3 className="text-2xl font-bold mb-8 text-center bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-cyan-500">
-              Generative AI & LLMs
+              AI, ML & Language Models
             </h3>
             <motion.div 
               variants={container}
@@ -67,10 +67,10 @@ export function Skills() {
             >
               {genAISkills.map((skill) => (
                 <motion.div key={skill.name} variants={item} className="glass p-4 rounded-xl flex items-center gap-4 hover:scale-105 transition-transform">
-                  <img src="/assets/checkmark.png" alt="check" className="w-6 h-6 invert dark:invert-0 opacity-70" />
+                  <img src="/assets/checkmark.png" alt="check" className="w-6 h-6 dark:invert opacity-70" />
                   <div>
                     <h4 className="font-semibold">{skill.name}</h4>
-                    <p className="text-sm text-muted">{skill.level}</p>
+                    {skill.level && <p className="text-sm text-muted">{skill.level}</p>}
                   </div>
                 </motion.div>
               ))}
@@ -85,7 +85,7 @@ export function Skills() {
             className="glass-card p-8 rounded-3xl"
           >
             <h3 className="text-2xl font-bold mb-8 text-center bg-clip-text text-transparent bg-gradient-to-r from-purple-500 to-pink-500">
-              MLOps & Infrastructure
+              Engineering & Infrastructure
             </h3>
             <motion.div 
               variants={container}
@@ -99,7 +99,7 @@ export function Skills() {
                   <img src="/assets/checkmark.png" alt="check" className="w-6 h-6 dark:invert opacity-70" />
                   <div>
                     <h4 className="font-semibold">{skill.name}</h4>
-                    <p className="text-sm text-muted">{skill.level}</p>
+                    {skill.level && <p className="text-sm text-muted">{skill.level}</p>}
                   </div>
                 </motion.div>
               ))}

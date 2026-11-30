@@ -1,0 +1,2 @@
+[   28926ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3003/_next/static/chunks/160d227i0~k~_.js:1
+[   29273ms] [WARNING] using deprecated parameters for the initialization function; pass a single object instead @ http://localhost:3003/_next/static/chunks/0f.-kf0bb2_3k.js:1

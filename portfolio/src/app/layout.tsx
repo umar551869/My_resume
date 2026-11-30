@@ -6,8 +6,8 @@ import { ThemeProvider } from "@/components/theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Muhammad Umar Ilyas | Portfolio",
-  description: "Data Scientist & ML Engineer Portfolio",
+  title: "Muhammad Umar Ilyas | AI/ML Engineer",
+  description: "Portfolio of Muhammad Umar Ilyas, AI/ML Engineer focused on Generative AI, NLP, retrieval systems, and multimodal applications.",
 };
 
 export default function RootLayout({

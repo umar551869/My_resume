@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "21st": {
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@21st-dev/magic@latest"
+      ],
+      "env": {
+        "API_KEY": "21st_sk_7ddb14b2632212b73c472c44617bbaf794314f103f014c09fed92dd624538bb6"
+      }
+    },
+    "21st-dev": {
+      "command": "cmd.exe",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@21st-dev/magic@latest"
+      ],
+      "env": {
+        "API_KEY": "21st_sk_7ddb14b2632212b73c472c44617bbaf794314f103f014c09fed92dd624538bb6"
+      }
+    }
+  }
+}

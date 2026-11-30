@@ -1,0 +1,4 @@
+[   12071ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3002/_next/static/chunks/0clx1a-w4-idu.js:1
+[   12383ms] [WARNING] using deprecated parameters for the initialization function; pass a single object instead @ http://localhost:3002/_next/static/chunks/0f.-kf0bb2_3k.js:1
+[  279406ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3002/_next/static/chunks/0clx1a-w4-idu.js:1
+[  279670ms] [WARNING] using deprecated parameters for the initialization function; pass a single object instead @ http://localhost:3002/_next/static/chunks/0f.-kf0bb2_3k.js:1

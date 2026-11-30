@@ -1,33 +1,28 @@
 "use client"
 
-import { motion } from "framer-motion"
+import { motion } from "motion/react"
 
 export function Projects() {
   const projects = [
     {
-      title: "Portable Cognitive Graph (PCG)",
-      stack: "Gemini AI • Vector Database • 3D Visualization • Node.js",
-      desc: "Autonomous knowledge pipeline extracting semantic insights from file systems via Gemini. Stores parsed data in a persistent vector database and visualizes cognitive relationships using an interactive, high-fidelity 3D neural interface."
+      title: "MiroFish MCP Integration",
+      stack: "Python • Model Context Protocol • AI Agents",
+      desc: "Integrated MiroFish simulation workflows into an MCP server for compatible AI assistants, including tool interfaces, simulation execution, task tracking, graph identifiers, and lifecycle management."
     },
     {
       title: "Legal Case Research Agent",
-      stack: "FastAPI • Next.js • FAISS • pgvector • LangChain • Docker",
-      desc: "Production-ready Legal Research AI with hybrid RAG retrieval (Supabase pgvector + FAISS + live web), a 3-tier LLM fallback chain (Qwen3 → LLaMA 3.1 → GPT-3.5), hallucination mitigation via sentence-level BART grounding, and a JWT-authenticated REST API with 4-worker Docker deployment and rate limiting."
+      stack: "FastAPI • Next.js • LangChain • FAISS • pgvector",
+      desc: "Built a RAG-powered legal research assistant that retrieves and synthesizes case information from document collections. Hybrid vector search, source citations, and grounding checks improve answer traceability; the Dockerized API includes authentication, rate limiting, and automated tests."
     },
     {
-      title: "Multimodal Semantic Search & Classification",
-      stack: "CLIP • FAISS • Transformers • SVM",
-      desc: "Multimodal semantic search engine using CLIP for text-to-image and image-to-image retrieval. FAISS with Product Quantization reduces memory usage while maintaining retrieval quality. Includes email intent classification benchmarking transformers vs traditional SVMs."
+      title: "Portable Cognitive Memory",
+      stack: "FastAPI • React • Three.js • SQLite • LLM APIs",
+      desc: "Created a local-first knowledge system that organizes information into a connected graph. An interactive React and Three.js interface supports graph exploration, while SQLite persistence and multiple LLM providers power flexible knowledge retrieval."
     },
     {
-      title: "Semantic Sentiment Engine & Forecasting",
-      stack: "Hugging Face • NLP • Ensemble Methods",
-      desc: "Real-time sentiment analysis pipeline using Hugging Face Transformers for continuous social media stream classification. Forecasting models leveraging advanced feature engineering and ensemble methods to improve time-series prediction accuracy over standard baselines."
-    },
-    {
-      title: "AI Recipe Generator",
-      stack: "CNNs • MobileNet • GPT • Computer Vision",
-      desc: "Hybrid multimodal system generating structured recipes from food images via a CV→NLP pipeline. Combines MobileNet-based food recognition with LLM-driven recipe generation for end-to-end food-to-recipe inference."
+      title: "Multimodal Semantic Search",
+      stack: "CLIP • FAISS • Transformers • Scikit-learn",
+      desc: "Developed text-to-image and image-to-image retrieval using CLIP embeddings and FAISS. Explored Product Quantization for efficient vector search and compared transformer-based and traditional machine learning approaches for classification."
     }
   ]
 
@@ -40,7 +35,7 @@ export function Projects() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <p className="text-muted uppercase tracking-widest mb-2 font-medium">Browse My Recent</p>
+          <p className="text-muted uppercase tracking-widest mb-2 font-medium">A Few More</p>
           <h2 className="text-4xl md:text-5xl font-bold">Projects</h2>
         </motion.div>
 
